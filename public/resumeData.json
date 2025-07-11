@@ -6,7 +6,7 @@
     "image": "profile-adeeb.jpg",
     "bio": "My name is Adeeb, I'm a Sr. Software Engineer & Technical Lead. Currently working for Apple  as well as working on starting to pursue a Masters in Applied Computer Science alongside developing my own tech startup.",
     "contactmessage": "Get in touch with me to receive further details, get coached or anything else.",
-    "email": "adman00794@gmail.com",
+    "email": "adeeb.dev@icloud.com",
     "phone": "+1 (510) 401-7568",
     "address": {
       "street": "123 Fake Street",
@@ -46,7 +46,7 @@
         "company": "Apple ",
         "title": "Sr. Software Engineer",
         "years": "Jan 2022 - Present",
-        "description": "Technical Lead: Developed, deployed, and maintained full-stack internal software applications for hardware support and R&D tools, collaborated to optimize architecture, achieving over 99% testing reliability, and implemented solutions to prevent human errors, saving significant data collection time annually."
+        "description": "Led front-end development for wireless power R&D automation with React, TypeScript, and Next.js, while engineering scalable backend systems using Node.js, Django, and PostgreSQL, deployed on Apple’s internal AWS and Kubernetes platforms. Designed high-performance GraphQL and FastAPI services, reducing manual overhead by over 75%, and enhanced scalability with DataLoader, pagination, and JWT authentication. Collaborated across teams to ensure seamless integrations, built AI-driven tools with LLMs and NLP to streamline workflows, and developed internal CLI tools to support development efficiency. Deployed serverless architectures with AWS Lambda, applied core networking principles to optimize delivery, and drove performance through code reviews and SQL optimization."
       },
       {
         "company": "Intel",
